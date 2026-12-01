@@ -17,4 +17,4 @@ These code files were prepared by Louison Cahen-Fourot and are shared under a MI
 
 ## Contact
 
-Any question on the code can be directed to Louison Cahen-Fourot (lcahenfo _at_ ruc.dk). Any questions on the model itself should be addressed to its author, Thomas Lagoarde-Ségot (see reference above).[Uploading SIM-E_hardcoded_github.R…]()
+Any question on the code can be directed to Louison Cahen-Fourot (lcahenfo _at_ ruc.dk). Any questions on the model itself should be addressed to its author, Thomas Lagoarde-Ségot (see reference above).
