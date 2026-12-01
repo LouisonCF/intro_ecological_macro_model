@@ -1,2 +1,20 @@
-# intro_ecological_macro_model
-This repository contains the R code of an simple ecological stock-flow consistent model to introduce students to Ecological Macroeconomics and ecological SFC modelling. These codes are used in the course Advanced Ecological Economics that I teach in the Msc in Economics at Roskilde University (Denmark)
+# Introduction to ecological macroeconomics modeling
+This repository contains the R codes of a simple ecological stock-flow consistent model to introduce students to Ecological Macroeconomics and ecological SFC modeling. These codes are used in the course _Advanced Ecological Economics_ that I teach in the Msc in Economics at Roskilde University (Denmark).
+
+The codes are based on the model in __Lagoarde-Ségot, T. 2025. Introduction to Ecological Macroeconomic Modeling, pp. 63–72, in Lagoarde-Ségot, T. (ed.), _Ecological Economics and Finance: An Introduction to Sustainable Monetary and Financial Systems_, Cham, Springer Nature Switzerland__
+
+These codes have an explicit pedagogical purpose and are primarily aimed at students willing to familiarize themselves with Ecological Macroeconomics and ecological SFC modeling. They can also be used as a starting point for further model development.
+
+The codes come in two versions:
+
+- The script _SIM-E_hardcoded_github.R_ "hardcodes" the model without using a specific package.
+
+- The script _SIM-E_packageSFCR_github_ codes the model using the [SFC-R package](https://joaomacalos.github.io/sfcr/index.html)
+
+## Licence
+
+These code files were prepared by Louison Cahen-Fourot and are shared under a MIT License (see the dedicated tab above).
+
+## Contact
+
+Any question on the code can be directed to Louison Cahen-Fourot (lcahenfo _at_ ruc.dk). Any questions on the model itself should be addressed to its author, Thomas Lagoarde-Ségot (see reference above).[Uploading SIM-E_hardcoded_github.R…]()
