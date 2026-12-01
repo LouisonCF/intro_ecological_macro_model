@@ -7,7 +7,7 @@ These codes have an explicit pedagogical purpose and are primarily aimed at stud
 
 The codes come in two versions:
 
-- The script _SIM-E_hardcoded.R_ "hardcodes" the model without using a specific package.
+- The script _SIM-E_hardcoded.R_ "hardcodes" the model without using a dedicated package.
 
 - The script _SIM-E_packageSFCR.R_ codes the model using the [SFC-R package](https://joaomacalos.github.io/sfcr/index.html)
 
