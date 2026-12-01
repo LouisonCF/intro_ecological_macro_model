@@ -13,7 +13,7 @@ The codes come in two versions:
 
 ## Licence
 
-These code files were prepared by Louison Cahen-Fourot and are shared under [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0License).
+These code files were prepared by Louison Cahen-Fourot and are shared under [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
 ## Contact
 
